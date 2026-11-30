@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28",
+ "generatedAt": "2026-11-30",
  "accounts": [
   "siwapanD",
   "KhunchayNe"
@@ -14,50 +14,15 @@
   "privateActive90d": 37,
   "publicShown": 41,
   "publicFeatured": 11,
-  "forks": 202,
-  "forksShown": 200,
+  "forks": 203,
+  "forksShown": 201,
   "forksWithOwnCommits": 3
  },
  "contributions": {
   "latest": {
-   "total": 993,
-   "private": 780,
+   "total": 992,
+   "private": 779,
    "days": [
-    {
-     "d": "2025-11-23",
-     "n": 1,
-     "l": "SECOND_QUARTILE"
-    },
-    {
-     "d": "2025-11-24",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-11-25",
-     "n": 1,
-     "l": "SECOND_QUARTILE"
-    },
-    {
-     "d": "2025-11-26",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-11-27",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-11-28",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-11-29",
-     "n": 0,
-     "l": "NONE"
-    },
     {
      "d": "2025-11-30",
      "n": 1,
@@ -1877,6 +1842,16 @@
      "d": "2026-11-28",
      "n": 2,
      "l": "SECOND_QUARTILE"
+    },
+    {
+     "d": "2026-11-29",
+     "n": 1,
+     "l": "SECOND_QUARTILE"
+    },
+    {
+     "d": "2026-11-30",
+     "n": 0,
+     "l": "NONE"
     }
    ]
   },
@@ -18371,7 +18346,7 @@
     ]
    },
    "2026": {
-    "total": 973,
+    "total": 974,
     "private": 778,
     "days": [
      {
@@ -20036,8 +20011,8 @@
      },
      {
       "d": "2026-11-29",
-      "n": 0,
-      "l": "NONE"
+      "n": 1,
+      "l": "SECOND_QUARTILE"
      },
      {
       "d": "2026-11-30",
@@ -20202,8 +20177,8 @@
     ]
    }
   },
-  "allTime": 1323,
-  "activeDays": 374,
+  "allTime": 1324,
+  "activeDays": 375,
   "longestStreak": 24
  },
  "languages": [
@@ -20814,6 +20789,15 @@
   }
  ],
  "forks": [
+  {
+   "name": "idea-autopilot",
+   "owner": "siwapanD",
+   "url": "https://github.com/siwapanD/idea-autopilot",
+   "language": "Rust",
+   "pushedAt": "2026-11-29",
+   "description": "Tray app that spends your spare AI quota researching and prototyping your ideas (any AI agent, free, GPL-3.0)",
+   "ownCommits": false
+  },
   {
    "name": "openbot",
    "owner": "siwapanD",
