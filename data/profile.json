@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-05",
  "accounts": [
   "siwapanD",
   "KhunchayNe"
  ],
  "counts": {
-  "private": 134,
+  "private": 136,
   "privateByAccount": {
-   "siwapanD": 41,
+   "siwapanD": 43,
    "KhunchayNe": 93
   },
   "privateComplete": true,
-  "privateActive90d": 37,
-  "publicShown": 41,
+  "privateActive90d": 39,
+  "publicShown": 42,
   "publicFeatured": 11,
   "forks": 204,
   "forksShown": 202,
@@ -20,8 +20,8 @@
  },
  "contributions": {
   "latest": {
-   "total": 999,
-   "private": 784,
+   "total": 1004,
+   "private": 788,
    "days": [
     {
      "d": "2025-11-30",
@@ -1865,6 +1865,16 @@
     },
     {
      "d": "2026-12-03",
+     "n": 0,
+     "l": "NONE"
+    },
+    {
+     "d": "2026-12-04",
+     "n": 5,
+     "l": "THIRD_QUARTILE"
+    },
+    {
+     "d": "2026-12-05",
      "n": 0,
      "l": "NONE"
     }
@@ -18361,8 +18371,8 @@
     ]
    },
    "2026": {
-    "total": 981,
-    "private": 783,
+    "total": 986,
+    "private": 787,
     "days": [
      {
       "d": "2026-01-01",
@@ -20051,8 +20061,8 @@
      },
      {
       "d": "2026-12-04",
-      "n": 0,
-      "l": "NONE"
+      "n": 5,
+      "l": "THIRD_QUARTILE"
      },
      {
       "d": "2026-12-05",
@@ -20192,14 +20202,14 @@
     ]
    }
   },
-  "allTime": 1331,
-  "activeDays": 377,
+  "allTime": 1336,
+  "activeDays": 378,
   "longestStreak": 24
  },
  "languages": [
   [
    "TypeScript",
-   55
+   56
   ],
   [
    "Dart",
@@ -20219,7 +20229,7 @@
   ],
   [
    "HTML",
-   9
+   11
   ],
   [
    "C++",
@@ -20343,7 +20353,7 @@
    },
    {
     "title": "ยังไม่ได้จัดหมวด",
-    "count": 95,
+    "count": 97,
     "summary": "โปรเจกต์ที่นับเข้ามาแล้ว แต่ยังไม่ได้สรุปเป็นหมวดงาน",
     "stack": []
    }
@@ -20372,6 +20382,17 @@
    "pushedAt": "2026-02-19",
    "note": "เอกสารและตัวอย่างการ deploy แอป AI ด้วย Docker",
    "group": "featured"
+  },
+  {
+   "name": "yuilong-demo",
+   "owner": "siwapanD",
+   "url": "https://github.com/siwapanD/yuilong-demo",
+   "homepage": null,
+   "language": "HTML",
+   "stars": 0,
+   "pushedAt": "2026-12-04",
+   "note": "Public interactive shop demo",
+   "group": "learning"
   },
   {
    "name": "skill",
