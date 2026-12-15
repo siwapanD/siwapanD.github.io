@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14",
+ "generatedAt": "2026-12-15",
  "accounts": [
   "siwapanD",
   "KhunchayNe"
@@ -11,8 +11,8 @@
    "KhunchayNe": 93
   },
   "privateComplete": true,
-  "privateActive90d": 39,
-  "publicShown": 43,
+  "privateActive90d": 40,
+  "publicShown": 45,
   "publicFeatured": 11,
   "forks": 205,
   "forksShown": 203,
@@ -20,8 +20,8 @@
  },
  "contributions": {
   "latest": {
-   "total": 1018,
-   "private": 807,
+   "total": 1027,
+   "private": 810,
    "days": [
     {
      "d": "2025-12-14",
@@ -1852,6 +1852,11 @@
      "d": "2026-12-14",
      "n": 0,
      "l": "NONE"
+    },
+    {
+     "d": "2026-12-15",
+     "n": 9,
+     "l": "FOURTH_QUARTILE"
     }
    ]
   },
@@ -18346,8 +18351,8 @@
     ]
    },
    "2026": {
-    "total": 1013,
-    "private": 807,
+    "total": 1022,
+    "private": 810,
     "days": [
      {
       "d": "2026-01-01",
@@ -20091,8 +20096,8 @@
      },
      {
       "d": "2026-12-15",
-      "n": 0,
-      "l": "NONE"
+      "n": 9,
+      "l": "FOURTH_QUARTILE"
      },
      {
       "d": "2026-12-16",
@@ -20177,8 +20182,8 @@
     ]
    }
   },
-  "allTime": 1363,
-  "activeDays": 384,
+  "allTime": 1372,
+  "activeDays": 385,
   "longestStreak": 24
  },
  "languages": [
@@ -20357,6 +20362,28 @@
    "pushedAt": "2026-02-19",
    "note": "เอกสารและตัวอย่างการ deploy แอป AI ด้วย Docker",
    "group": "featured"
+  },
+  {
+   "name": "sec-repo",
+   "owner": "siwapanD",
+   "url": "https://github.com/siwapanD/sec-repo",
+   "homepage": null,
+   "language": null,
+   "stars": 0,
+   "pushedAt": "2026-12-15",
+   "note": "",
+   "group": "learning"
+  },
+  {
+   "name": "my-first-repo",
+   "owner": "siwapanD",
+   "url": "https://github.com/siwapanD/my-first-repo",
+   "homepage": null,
+   "language": null,
+   "stars": 0,
+   "pushedAt": "2026-12-15",
+   "note": "",
+   "group": "learning"
   },
   {
    "name": "javis-router",
@@ -20816,7 +20843,7 @@
    "owner": "siwapanD",
    "url": "https://github.com/siwapanD/openbot-purple",
    "language": "TypeScript",
-   "pushedAt": "2026-12-12",
+   "pushedAt": "2026-12-15",
    "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
    "ownCommits": false
   },
