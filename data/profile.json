@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17",
+ "generatedAt": "2026-12-18",
  "accounts": [
   "siwapanD",
   "KhunchayNe"
@@ -12,7 +12,7 @@
   },
   "privateComplete": true,
   "privateActive90d": 39,
-  "publicShown": 45,
+  "publicShown": 46,
   "publicFeatured": 11,
   "forks": 205,
   "forksShown": 203,
@@ -20,7 +20,7 @@
  },
  "contributions": {
   "latest": {
-   "total": 1027,
+   "total": 1030,
    "private": 810,
    "days": [
     {
@@ -1867,6 +1867,11 @@
      "d": "2026-12-17",
      "n": 0,
      "l": "NONE"
+    },
+    {
+     "d": "2026-12-18",
+     "n": 3,
+     "l": "THIRD_QUARTILE"
     }
    ]
   },
@@ -18361,7 +18366,7 @@
     ]
    },
    "2026": {
-    "total": 1022,
+    "total": 1025,
     "private": 810,
     "days": [
      {
@@ -20121,8 +20126,8 @@
      },
      {
       "d": "2026-12-18",
-      "n": 0,
-      "l": "NONE"
+      "n": 3,
+      "l": "THIRD_QUARTILE"
      },
      {
       "d": "2026-12-19",
@@ -20192,8 +20197,8 @@
     ]
    }
   },
-  "allTime": 1372,
-  "activeDays": 385,
+  "allTime": 1375,
+  "activeDays": 386,
   "longestStreak": 24
  },
  "languages": [
@@ -20215,7 +20220,7 @@
   ],
   [
    "Python",
-   15
+   16
   ],
   [
    "HTML",
@@ -20372,6 +20377,17 @@
    "pushedAt": "2026-02-19",
    "note": "เอกสารและตัวอย่างการ deploy แอป AI ด้วย Docker",
    "group": "featured"
+  },
+  {
+   "name": "fastapi-lab",
+   "owner": "siwapanD",
+   "url": "https://github.com/siwapanD/fastapi-lab",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "pushedAt": "2026-12-18",
+   "note": "",
+   "group": "learning"
   },
   {
    "name": "sec-repo",
