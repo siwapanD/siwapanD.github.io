@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18",
+ "generatedAt": "2026-12-19",
  "accounts": [
   "siwapanD",
   "KhunchayNe"
@@ -12,7 +12,7 @@
   },
   "privateComplete": true,
   "privateActive90d": 39,
-  "publicShown": 46,
+  "publicShown": 47,
   "publicFeatured": 11,
   "forks": 205,
   "forksShown": 203,
@@ -20,7 +20,7 @@
  },
  "contributions": {
   "latest": {
-   "total": 1030,
+   "total": 1031,
    "private": 810,
    "days": [
     {
@@ -1872,6 +1872,11 @@
      "d": "2026-12-18",
      "n": 3,
      "l": "THIRD_QUARTILE"
+    },
+    {
+     "d": "2026-12-19",
+     "n": 1,
+     "l": "SECOND_QUARTILE"
     }
    ]
   },
@@ -18366,7 +18371,7 @@
     ]
    },
    "2026": {
-    "total": 1025,
+    "total": 1026,
     "private": 810,
     "days": [
      {
@@ -20131,8 +20136,8 @@
      },
      {
       "d": "2026-12-19",
-      "n": 0,
-      "l": "NONE"
+      "n": 1,
+      "l": "SECOND_QUARTILE"
      },
      {
       "d": "2026-12-20",
@@ -20197,8 +20202,8 @@
     ]
    }
   },
-  "allTime": 1375,
-  "activeDays": 386,
+  "allTime": 1376,
+  "activeDays": 387,
   "longestStreak": 24
  },
  "languages": [
@@ -20211,16 +20216,16 @@
    19
   ],
   [
+   "Python",
+   17
+  ],
+  [
    "JavaScript",
    17
   ],
   [
    "C#",
    17
-  ],
-  [
-   "Python",
-   16
   ],
   [
    "HTML",
@@ -20377,6 +20382,17 @@
    "pushedAt": "2026-02-19",
    "note": "เอกสารและตัวอย่างการ deploy แอป AI ด้วย Docker",
    "group": "featured"
+  },
+  {
+   "name": "py_b",
+   "owner": "KhunchayNe",
+   "url": "https://github.com/KhunchayNe/py_b",
+   "homepage": null,
+   "language": "Python",
+   "stars": 0,
+   "pushedAt": "2026-12-19",
+   "note": "",
+   "group": "learning"
   },
   {
    "name": "fastapi-lab",
