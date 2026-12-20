@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19",
+ "generatedAt": "2026-12-20",
  "accounts": [
   "siwapanD",
   "KhunchayNe"
@@ -12,7 +12,7 @@
   },
   "privateComplete": true,
   "privateActive90d": 39,
-  "publicShown": 47,
+  "publicShown": 48,
   "publicFeatured": 11,
   "forks": 205,
   "forksShown": 203,
@@ -20,44 +20,9 @@
  },
  "contributions": {
   "latest": {
-   "total": 1031,
-   "private": 810,
+   "total": 1039,
+   "private": 809,
    "days": [
-    {
-     "d": "2025-12-14",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-12-15",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-12-16",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-12-17",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-12-18",
-     "n": 0,
-     "l": "NONE"
-    },
-    {
-     "d": "2025-12-19",
-     "n": 1,
-     "l": "SECOND_QUARTILE"
-    },
-    {
-     "d": "2025-12-20",
-     "n": 0,
-     "l": "NONE"
-    },
     {
      "d": "2025-12-21",
      "n": 1,
@@ -130,8 +95,8 @@
     },
     {
      "d": "2026-01-04",
-     "n": 1,
-     "l": "SECOND_QUARTILE"
+     "n": 0,
+     "l": "NONE"
     },
     {
      "d": "2026-01-05",
@@ -1877,6 +1842,11 @@
      "d": "2026-12-19",
      "n": 1,
      "l": "SECOND_QUARTILE"
+    },
+    {
+     "d": "2026-12-20",
+     "n": 10,
+     "l": "FOURTH_QUARTILE"
     }
    ]
   },
@@ -18371,8 +18341,8 @@
     ]
    },
    "2026": {
-    "total": 1026,
-    "private": 810,
+    "total": 1035,
+    "private": 809,
     "days": [
      {
       "d": "2026-01-01",
@@ -18391,8 +18361,8 @@
      },
      {
       "d": "2026-01-04",
-      "n": 1,
-      "l": "SECOND_QUARTILE"
+      "n": 0,
+      "l": "NONE"
      },
      {
       "d": "2026-01-05",
@@ -20141,8 +20111,8 @@
      },
      {
       "d": "2026-12-20",
-      "n": 0,
-      "l": "NONE"
+      "n": 10,
+      "l": "FOURTH_QUARTILE"
      },
      {
       "d": "2026-12-21",
@@ -20202,7 +20172,7 @@
     ]
    }
   },
-  "allTime": 1376,
+  "allTime": 1385,
   "activeDays": 387,
   "longestStreak": 24
  },
@@ -20382,6 +20352,17 @@
    "pushedAt": "2026-02-19",
    "note": "เอกสารและตัวอย่างการ deploy แอป AI ด้วย Docker",
    "group": "featured"
+  },
+  {
+   "name": "ai_proj",
+   "owner": "siwapanD",
+   "url": "https://github.com/siwapanD/ai_proj",
+   "homepage": null,
+   "language": null,
+   "stars": 0,
+   "pushedAt": "2026-12-20",
+   "note": "",
+   "group": "learning"
   },
   {
    "name": "py_b",
