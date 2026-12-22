@@ -980,8 +980,8 @@
     },
     {
      "d": "2026-06-30",
-     "n": 1,
-     "l": "SECOND_QUARTILE"
+     "n": 0,
+     "l": "NONE"
     },
     {
      "d": "2026-07-01",
@@ -1855,8 +1855,8 @@
     },
     {
      "d": "2026-12-22",
-     "n": 0,
-     "l": "NONE"
+     "n": 1,
+     "l": "SECOND_QUARTILE"
     }
    ]
   },
@@ -19256,8 +19256,8 @@
      },
      {
       "d": "2026-06-30",
-      "n": 1,
-      "l": "SECOND_QUARTILE"
+      "n": 0,
+      "l": "NONE"
      },
      {
       "d": "2026-07-01",
@@ -20131,8 +20131,8 @@
      },
      {
       "d": "2026-12-22",
-      "n": 0,
-      "l": "NONE"
+      "n": 1,
+      "l": "SECOND_QUARTILE"
      },
      {
       "d": "2026-12-23",
@@ -20872,6 +20872,15 @@
  ],
  "forks": [
   {
+   "name": "Friday",
+   "owner": "siwapanD",
+   "url": "https://github.com/siwapanD/Friday",
+   "language": "JavaScript",
+   "pushedAt": "2026-12-22",
+   "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
+   "ownCommits": false
+  },
+  {
    "name": "openbot-purple",
    "owner": "siwapanD",
    "url": "https://github.com/siwapanD/openbot-purple",
@@ -21184,15 +21193,6 @@
    "language": "TypeScript",
    "pushedAt": "2026-08-10",
    "description": "The open-source CapCut alternative",
-   "ownCommits": false
-  },
-  {
-   "name": "9router",
-   "owner": "siwapanD",
-   "url": "https://github.com/siwapanD/9router",
-   "language": "JavaScript",
-   "pushedAt": "2026-08-03",
-   "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
    "ownCommits": false
   },
   {
